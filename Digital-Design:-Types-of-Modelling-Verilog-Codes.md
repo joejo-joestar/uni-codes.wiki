@@ -1,8 +1,6 @@
-## Digital Design: Types of Modelling Verilog Codes
-
 There are 4 Main Models that can be followed to write any verilog code depending on their cases:
 
-#### Gate Level Modelling:
+## Gate Level Modelling:
 
 - As seen in [**this code**](./Experiment%20Runs/Expt03/R1_Ckt_GateModelling.sv)
 
@@ -10,7 +8,7 @@ There are 4 Main Models that can be followed to write any verilog code depending
 
 <br>
 
-#### Dataflow Modelling:
+## Dataflow Modelling:
 
 - As seen in [**this code**](./Assignment%20Programs/Expt03/Q02_Eqn_Ckt_Dataflow.sv)
 
@@ -18,7 +16,7 @@ There are 4 Main Models that can be followed to write any verilog code depending
 
 <br>
 
-#### Behavioral Modelling:
+## Behavioral Modelling:
 
 - As seen in [**this code**](./Assignment%20Programs/Expt04/Q03_Full_Subtarctor_Behavior.sv)
 
@@ -33,7 +31,7 @@ There are 4 Main Models that can be followed to write any verilog code depending
 
 <br>
 
-#### Structural Modelling:
+## Structural Modelling:
 
 - As seen in [**this code**](./Self%20Evaluation%20Programs/Expt04/SE05_FullSubber_Struct.sv) and [**this code**](./Experiment%20Runs/Expt04/R3_parallel_adder)
 
