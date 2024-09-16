@@ -1,0 +1,137 @@
+## SR Flip Flop
+
+### Truth Table
+
+|     clk      |  S  |  R  | Q(t+1) | Q(t+1)' | Operation |
+| :----------: | :-: | :-: | :----: | :-----: | :-------: |
+| $\downarrow$ |  x  |  x  |  Q(t)  |  Q(t)'  | No Change |
+|  $\uparrow$  |  0  |  0  |  Q(t)  |  Q(t)'  | No Change |
+|  $\uparrow$  |  0  |  1  |   0    |    1    |   Reset   |
+|  $\uparrow$  |  1  |  0  |   1    |    0    |    Set    |
+|  $\uparrow$  |  1  |  1  |   1    |    1    |  Invalid  |
+
+### Characteristics Table
+
+|  S  |  R  | Q(t) | Q(t+1) |
+| :-: | :-: | :--: | :----: |
+|  0  |  0  |  0   |   0    |
+|  0  |  0  |  1   |   1    |
+|  0  |  1  |  0   |   0    |
+|  0  |  1  |  1   |   0    |
+|  1  |  0  |  0   |   1    |
+|  1  |  0  |  1   |   1    |
+|  1  |  1  |  0   |   x    |
+|  1  |  1  |  1   |   x    |
+
+### Excitation Table
+
+| Q(t) | Q(t+1) |  S  |  R  |
+| :--: | :----: | :-: | :-: |
+|  0   |   0    |  0  |  x  |
+|  0   |   1    |  1  |  0  |
+|  1   |   0    |  0  |  1  |
+|  1   |   1    |  x  |  0  |
+
+---
+
+<br>
+
+## JK Flip Flop
+
+### Truth Table
+
+|     clk      |  J  |  K  | Q(t+1) | Operation |
+| :----------: | :-: | :-: | :----: | :-------: |
+| $\downarrow$ |  x  |  x  |  Q(t)  | No Change |
+|  $\uparrow$  |  0  |  0  |  Q(t)  | No Change |
+|  $\uparrow$  |  0  |  1  |   0    |   Reset   |
+|  $\uparrow$  |  1  |  0  |   1    |    Set    |
+|  $\uparrow$  |  1  |  1  | Q(t)'  |  Toggle   |
+
+### Characteristics Table
+
+|  J  |  K  | Q(t) | Q(t+1) |
+| :-: | :-: | :--: | :----: |
+|  0  |  0  |  0   |   0    |
+|  0  |  0  |  1   |   1    |
+|  0  |  1  |  0   |   0    |
+|  0  |  1  |  1   |   0    |
+|  1  |  0  |  0   |   1    |
+|  1  |  0  |  1   |   1    |
+|  1  |  1  |  0   |   1    |
+|  1  |  1  |  1   |   0    |
+
+### Excitation Table
+
+| Q(t) | Q(t+1) |  J  |  K  |
+| :--: | :----: | :-: | :-: |
+|  0   |   0    |  0  |  x  |
+|  0   |   1    |  1  |  x  |
+|  1   |   0    |  x  |  1  |
+|  1   |   1    |  x  |  0  |
+
+---
+
+<br>
+
+## D Flip Flop
+
+### Truth Table
+
+|     clk      |  D  | Q(t+1) | Operation |
+| :----------: | :-: | :----: | :-------: |
+| $\downarrow$ |  x  |  Q(t)  | No Change |
+|  $\uparrow$  |  0  |   0    |   Reset   |
+|  $\uparrow$  |  1  |   1    |    Set    |
+
+### Characteristics Table
+
+|  D  | Q(t) | Q(t+1) |
+| :-: | :--: | :----: |
+|  0  |  0   |   0    |
+|  0  |  1   |   0    |
+|  1  |  0   |   1    |
+|  1  |  1   |   1    |
+
+### Excitation Table
+
+| Q(t) | Q(t+1) |  D  |
+| :--: | :----: | :-: |
+|  0   |   0    |  0  |
+|  0   |   1    |  1  |
+|  1   |   0    |  0  |
+|  1   |   1    |  1  |
+
+---
+
+<br>
+
+## T Flip Flop
+
+### Truth Table
+
+|     clk      |  T  | Q(t+1) | Operation |
+| :----------: | :-: | :----: | :-------: |
+| $\downarrow$ |  x  |  Q(t)  | No Change |
+|  $\uparrow$  |  0  |  Q(t)  | No Change |
+|  $\uparrow$  |  1  | Q(t)'  |  Toggle   |
+
+### Characteristics Table
+
+|  T  | Q(t) | Q(t+1) |
+| :-: | :--: | :----: |
+|  0  |  0   |   0    |
+|  0  |  1   |   1    |
+|  1  |  0   |   1    |
+|  1  |  1   |   0    |
+
+### Excitation Table
+
+| Q(t) | Q(t+1) |  T  |
+| :--: | :----: | :-: |
+|  0   |   0    |  0  |
+|  0   |   1    |  1  |
+|  1   |   0    |  1  |
+|  1   |   1    |  0  |
+
+---
