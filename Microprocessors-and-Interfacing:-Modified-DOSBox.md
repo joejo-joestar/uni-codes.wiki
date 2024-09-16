@@ -8,7 +8,11 @@ New features:
 5. 📸 Better, higher quality screenshots, for submitting in Classroom
 6. Also, you can now resize the window however you want, making your screen a bit tidier :)
 
+---
+
 [**TASM + DOSBox Package Download**](https://drive.google.com/drive/folders/10TaqTG5dcWyXvVgR5hMfk8gMqvBiukgJ)
+
+---
 
 To get started, open this link, and watch the "INSTRUCTIONS" video (it has subtitles, click the "CC" button):
 
