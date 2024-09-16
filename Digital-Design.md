@@ -1,11 +1,11 @@
 
 ## FYIs
 
-- [Types of Modelling Verilog Codes](/Year%202/Digital%20Design/.FYI1.md)
-- [MultiBit Numbers](/Year%202/Digital%20Design/.FYI2.md)
-- [Basic Gates with Universal Gates](/Year%202/Digital%20Design/.FYI3.md)
-- [Boolean Operations](/Year%202/Digital%20Design/.FYI4.md)
-- [Common Tables for Flip Flops and Stuff](/Year%202/Digital%20Design/.FYI5.md)
+- [Types of Modelling Verilog Codes](https://github.com/joejo-joestar/uni-codes/wiki/Digital-Design:-Types-of-Modelling-Verilog-Codes)
+- [MultiBit Numbers](https://github.com/joejo-joestar/uni-codes/wiki/Digital-Design:-MultiBit-Numbers)
+- [Basic Gates with Universal Gates](https://github.com/joejo-joestar/uni-codes/wiki/Digital-Design:-Basic-Gates-with-Universal-Gates)
+- [Boolean Operations](https://github.com/joejo-joestar/uni-codes/wiki/Digital-Design:-Boolean-Operations)
+- [Common Tables for Flip Flops and Stuff](https://github.com/joejo-joestar/uni-codes/wiki/Digital-Design:-Common-Tables-for-Flip-Flops-and-Stuff)
 
 <br>
 
