@@ -1,0 +1,83 @@
+All Basic Gates can we redrawn with Universal Gates
+
+## NOT Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/not.png" alt="NOT Gate" title="NOT Gate">
+
+</p>
+
+### NOT with NAND Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/notwnand.png" alt="NOT with NAND Gate" title="NOT with NAND Gate">
+
+</p>
+
+### NOT with NOR Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/notwnor.png" alt="NOT with NOR Gate" title="NOT with NOR Gate">
+
+</p>
+
+<br>
+
+---
+
+## OR Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/or.png" alt="OR Gate" title="OR Gate">
+
+</p>
+
+### OR with NAND Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/orwnand.png" alt="OR with NAND Gate" title="OR with NAND Gate">
+
+</p>
+
+### OR with NOR Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/orwnor.png" alt="OR with NOR Gate" title="OR with NOR Gate">
+
+</p>
+
+<br>
+
+---
+
+## AND Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/and.png" alt="AND Gate" title="AND Gate">
+
+</p>
+
+### AND with NAND Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/andwnand.png" alt="AND with NAND Gate" title="AND with NAND Gate">
+
+</p>
+
+### AND with NOR Gate
+
+<p align="center">
+
+<img src="https://github.com/joejo-joestar/uni-codes/blob/main/Year%202/Digital%20Design/.assets/lgates/andwnor.png" alt="AND with NOR Gate" title="AND with NOR Gate">
+
+</p>
+
+<br>
