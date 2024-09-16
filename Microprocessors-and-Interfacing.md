@@ -7,7 +7,7 @@
 
 ## How to Run the Code
 
-Most of these codes can be run on [DOSBox](https://drive.google.com/drive/folders/10TaqTG5dcWyXvVgR5hMfk8gMqvBiukgJ) Modified by [@SreenikethanI](https://github.com/SreenikethanI). Refer to this page for more details on the [modified DOSBox]()
+Most of these codes can be run on [DOSBox](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing:-Modified-DOSBox) Modified by [@SreenikethanI](https://github.com/SreenikethanI). Refer to this page for more details on the [modified DOSBox](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing:-Modified-DOSBox)
 
 ---
 
