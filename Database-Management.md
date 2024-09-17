@@ -1,0 +1,1 @@
+All the queries in the [Database Management directory](https://github.com/joejo-joestar/uni-codes/tree/main/Year%202/Database%20Management) can be executed in the [MySQL Workbench](https://www.mysql.com/)
