@@ -1,3 +1,4 @@
+# Index
 - [**Home**](https://github.com/joejo-joestar/uni-codes/wiki)
 - [**Computer Programming**](https://github.com/joejo-joestar/uni-codes/wiki/Computer-Programming)
 - [**Digital Design**](https://github.com/joejo-joestar/uni-codes/wiki/Digital-Design)
