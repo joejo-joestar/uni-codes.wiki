@@ -1,0 +1,1 @@
+All the codes in the [Object Oriented Programming directory](https://github.com/joejo-joestar/uni-codes/tree/main/Year%202/Object%20Oriented%20Programming) can be run on an [Online Complier](https://www.onlinegdb.com/) in Java/C or can be downloaded and run in [VSCode](https://code.visualstudio.com/) or such.
