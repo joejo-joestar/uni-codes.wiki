@@ -14,7 +14,7 @@ New features:
 
 ---
 
-To get started, open this link, and watch the "INSTRUCTIONS" video (it has subtitles, click the "CC" button):
+To get started, open this link, and watch the ["INSTRUCTIONS" video](https://drive.google.com/file/d/1-9AGGUEPIYm3n096VXRM-VXJZL3gV8fx/view?usp=drive_link) (it has subtitles, click the "CC" button):
 
 The Video Explains:
 1. Setup
