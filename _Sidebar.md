@@ -13,3 +13,7 @@
 - [**Microprocessors and Interfacing**](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing)
   - [Control Word](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing:-Control-Word)
 - [**Computer Architecture**](https://github.com/joejo-joestar/uni-codes/wiki/Computer-Architecture)
+
+<p align = "center">
+  <img src="https://www.gstatic.com/android/keyboard/emojikitchen/20240206/u1f4bb/u1f4bb_u1f431.png" alt="Coding Car" title="Coding Car" width="32">
+</p>
