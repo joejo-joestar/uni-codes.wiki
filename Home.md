@@ -1,6 +1,6 @@
 # Welcome to the [uni-codes](https://github.com/joejo-joestar/uni-codes) Wiki!
 
-The [uni-codes](https://github.com/joejo-joestar/uni-codes) Wiki is a comprehensive resource for understanding the [uni-codes](https://github.com/joejo-joestar/uni-codes) project. This wiki serves as a central hub for documentation and other important information related to the repository.
+The [uni-codes](https://github.com/joejo-joestar/uni-codes) Wiki is a comprehensive resource for understanding the [uni-codes](https://github.com/joejo-joestar/uni-codes) repository. This wiki serves as a central hub for documentation and other important information related to the repository.
 
 ## Getting Started
 
