@@ -5,4 +5,4 @@ All the codes in the [Data Structures and Algorithms directory](https://github.c
 ## Shameless Plug
 
 I am also working on another repository fully dedicated to DSA.
-Feel free to go through and contribute to the [DSA-Stuff repo](https://github.com/joejo-joestar/DSA-Stuff) asw
+Feel free to go through and contribute to the [DSA-Stuff repo](https://github.com/joejo-joestar/DSA-Stuff) as well.
