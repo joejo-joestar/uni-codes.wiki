@@ -9,6 +9,9 @@
 
 Most of these codes can be run on [DOSBox](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing:-Modified-DOSBox) Modified by [@SreenikethanI](https://github.com/SreenikethanI). Refer to this page for more details on the [modified DOSBox](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing:-Modified-DOSBox)
 
+The `.pdsprj` files require access to a licensed copy of the [Proteus Software](https://www.labcenter.com/simulation/) which is available in all computers in room 332.
+For any assistance feel free to reach out to me.
+
 <br>
 
 ---
