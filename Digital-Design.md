@@ -13,7 +13,7 @@
 
 ## How to Run the Code
 
-**Note:** These codes can be run in [EDA Playground](https://edaplayground.com).
+**Most of the codes with test benches can be run in [EDA Playground](https://edaplayground.com).**
 
 Use the settings as shown below:
 
@@ -26,6 +26,11 @@ Use the settings as shown below:
 </div>
 
 <br>
+
+**The other programs require an FPGA to test on.**
+
+The software used for those experiments is the [Intel Quartus® Prime](https://www.intel.com/content/www/us/en/software-kit/825278/intel-quartus-prime-lite-edition-design-software-version-23-1-1-for-windows.html).
+
 
 ---
 
