@@ -23,4 +23,4 @@ This is just an unofficial repo to store most of my codes from all the different
 
 ---
 
-We hope you find the [uni-codes](https://github.com/joejo-joestar/uni-codes) Wiki helpful and informative. If you have any suggestions or feedback, please feel free to contribute and help us improve this resource.
+We hope you find the [uni-codes](https://github.com/joejo-joestar/uni-codes) Wiki helpful and informative. If you have any suggestions or feedback, please feel free to contribute and help me improve this resource.
