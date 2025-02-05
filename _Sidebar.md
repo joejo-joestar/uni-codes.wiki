@@ -13,7 +13,7 @@
 - [**Microprocessors and Interfacing**](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing)
   - [Control Word](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing:-Control-Word)
 - [**Computer Architecture**](https://github.com/joejo-joestar/uni-codes/wiki/Computer-Architecture)
-- [**Compiler Constructure**](https://github.com/joejo-joestar/uni-codes/wiki/Compiler-Constructure)
+- [**Compiler Construction**](https://github.com/joejo-joestar/uni-codes/wiki/Compiler-Construction)
 - [**Computer Networks**](https://github.com/joejo-joestar/uni-codes/wiki/Computer-Networks)
 
 <p align = "center">
