@@ -1,5 +1,3 @@
-## ⚠️WIP! Please note that this page is incomplete for now⚠️
-
 Control words are **Byte (8 - bit)** data input into the control register of 8255A PPI
 <div align="center">
 
@@ -72,6 +70,17 @@ There are also 3 port modes for the 8255A PPI
 
 </div>
 
-<!-- TODO: fin this -->
-## Bit Set Reset Mode
+<br>
 
+## Bit Set Reset Mode
+<div align="center">
+
+|          `D7`           | `D6`  | `D5`  | `D4`  |             `D3`              |        `D2`         |             `D1`              |      `D0`       |
+| :---------------------: | :---: | :---: | :---: | :---------------------------: | :-----------------: | :---------------------------: | :-------------: |
+| I/O Mode<br/>(Always 0) |  `X`  |  `X`  |  `X`  | Port `C` bit number<br/>(MSB) | Port `C` bit number | Port `C` bit number<br/>(LSB) | `Set` / `Reset` |
+</div>
+
+*Note:*
+- `D7` has to remain `0` in this mode of operation
+- `D6`, `D5` and `D4` are not used in this mode. Hence the `X` (Don't Care)
+- Only one bit (of the total 8 bits) of **Port `C`** can either be `set`, or `reset` at a times
