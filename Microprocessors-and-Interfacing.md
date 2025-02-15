@@ -1,3 +1,5 @@
+A Comprehensive list of all **x86 Instruction Set** can be found [here](https://www.felixcloutier.com/x86/) or [here](https://fragglet.github.io/dos-help-files/alang.hlp/x_at_L840f.html).
+
 ## FYIs
 - [Control Word](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing:-Control-Word)
 
