@@ -1,5 +1,5 @@
 
-## FYIs
+## FYIs 📚
 
 - [Types of Modelling Verilog Codes](https://github.com/joejo-joestar/uni-codes/wiki/Digital-Design:-Types-of-Modelling-Verilog-Codes)
 - [MultiBit Numbers](https://github.com/joejo-joestar/uni-codes/wiki/Digital-Design:-MultiBit-Numbers)
@@ -11,7 +11,7 @@
 
 ---
 
-## How to Run the Code
+## How to Run the Code 💻
 
 **Most of the codes with test benches can be run in [EDA Playground](https://edaplayground.com).**
 
