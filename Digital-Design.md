@@ -34,7 +34,7 @@ The software used for those experiments is the [Intel Quartus® Prime](https://w
 
 ---
 
-## To View Binary Output in EPWave
+## To View Binary Output in EPWave 📈
 
 EPWave defaults waveform signals to Hexadecimal (Output of [this code](Year%202/Digital%20Design/Self%20Evaluation%20Programs/Expt04/SE09_GrayCodetoBinary.sv)):
 
@@ -66,5 +66,5 @@ The final output should be
 
 ---
 
-## Useful VS Code Extensions
+## Useful VS Code Extensions 👾
 - Formatting, Snippets and Syntax Highlighting [Masahiro Hiramori | Verilog-HDL/SystemVerilog/Bluespec SystemVerilog](https://marketplace.visualstudio.com/items?itemName=mshr-h.VerilogHDL)
