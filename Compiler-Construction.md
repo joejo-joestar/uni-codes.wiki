@@ -6,5 +6,5 @@ You can use this below command to run the compiled `lex` file
 lex {your lex file} ; cc lex.yy.c -lfl ; a.out
 ```
 
-## Useful VS Code Extensions
+## Useful VS Code Extensions 👾
 - Code Formatter: [luniclynx | Lex](https://marketplace.visualstudio.com/items?itemName=luniclynx.lex)
