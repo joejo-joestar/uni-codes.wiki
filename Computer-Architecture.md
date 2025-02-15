@@ -4,6 +4,6 @@ All the codes in the [Computer Architecture directory](https://github.com/joejo-
 
 A Comprehensive list of all **MIPS Instruction Set** can be found [here](https://cgi.cse.unsw.edu.au/~cs1521/23T2/resources/mips-guide.html).
 
-## Useful VS Code Extensions
+## Useful VS Code Extensions 👾
 - Snippets and Such: [kdarkhan | MIPS Support](https://marketplace.visualstudio.com/items?itemName=kdarkhan.mips)
 - Code Formatter: [AngaBlue | MIPS Assembly Formatter](https://marketplace.visualstudio.com/items?itemName=AngaBlue.asm-formatter)
