@@ -14,6 +14,7 @@
   - [Control Word](https://github.com/joejo-joestar/uni-codes/wiki/Microprocessors-and-Interfacing:-Control-Word)
 - [**Computer Architecture**](https://github.com/joejo-joestar/uni-codes/wiki/Computer-Architecture)
 - [**Compiler Construction**](https://github.com/joejo-joestar/uni-codes/wiki/Compiler-Construction)
+  - [Regular Expressions]https://github.com/joejo-joestar/uni-codes/wiki/Compiler-Construction:-Regular-Expressions
 - [**Computer Networks**](https://github.com/joejo-joestar/uni-codes/wiki/Computer-Networks)
 
 <p align = "center">
