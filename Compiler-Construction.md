@@ -7,4 +7,4 @@ lex {your lex file} ; cc lex.yy.c -lfl ; a.out
 ```
 
 ## Useful VS Code Extensions 👾
-- Code Formatter: [luniclynx | Lex](https://marketplace.visualstudio.com/items?itemName=luniclynx.lex)
+- Code Formatter: [daohong emilio | Yash](https://marketplace.visualstudio.com/items?itemName=daohong-emilio.yash)
