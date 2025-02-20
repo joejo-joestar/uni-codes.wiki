@@ -6,5 +6,8 @@ You can use this below command to run the compiled `lex` file
 lex {your lex file} ; cc lex.yy.c -lfl ; a.out
 ```
 
+## FYIs 📚
+- [Regular Expressions](https://github.com/joejo-joestar/uni-codes/wiki/Compiler-Construction:-Regular-Expressions)
+
 ## Useful VS Code Extensions 👾
 - Code Formatter: [daohong emilio | Yash](https://marketplace.visualstudio.com/items?itemName=daohong-emilio.yash)
