@@ -9,7 +9,7 @@ We use [Lex](https://www.wikiwand.com/en/articles/Lex_(software)) or [flex](http
 |         `\n`         | The newline                                                                   | `\n`       | `\n`                               |
 |       `"test"`       | The string `"test"`                                                           | `"test"`   | `test`                             |
 |         `.`          | Any character excluding `\n`                                                  | `.`        | `a`, `b`, `A`, `B`, `0`, `\t`, `+` |
-|         `r+`         | One or more occurrences of regex`r`                                           | `a+`       | `a`, `aa`, `aaa`, `aaaaaaaaa`      |
+|         `r+`         | One or more occurrences of regex `r`                                           | `a+`       | `a`, `aa`, `aaa`, `aaaaaaaaa`      |
 |         `r*`         | Zero or more occurrences of regex `r`                                         | `a*`       | ` `, `a`, `aa`, `aaa`, `aaaaaaaa`  |
 |         `r?`         | Zero or one occurrences of regex `r`                                          | `a?`       | ` `, `a`                           |
 |         `^r`         | Regex `r` at the start of an input                                            | `^a`       | `a`, `abc`, `abcdef`               |
