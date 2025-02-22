@@ -23,6 +23,12 @@ We use [Lex](https://www.wikiwand.com/en/articles/Lex_(software)) or [flex](http
 |    `(r)`    | Higher Precedence (grouping regex)                                            | `(a\|b)?`  | `\0`, `a`, `b`                     |
 |  `[ \t\n]`  | Class of whitespaces                                                          | `[ \t\n]`  | ` `, `\t`, `\n`                    |
 
+<br>
+
+More information on Regular Expressions can be found
+- [Official Flex Documentation](https://westes.github.io/flex/manual/Patterns.html#Patterns)
+- [This Cheat Sheet Page](https://www.rexegg.com/regex-quickstart.php#chars)
+
 ## Conflicting RegEx
 Some Regex can be used to match multiple patterns in the same input.
 But this issue is resolved by `lex` itself.
