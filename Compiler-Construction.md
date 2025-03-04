@@ -1,9 +1,15 @@
 All the codes in the [Compiler Construction directory](https://github.com/joejo-joestar/uni-codes/tree/main/Year%203/Compiler%20Construction) can be run on any terminal with [lex](https://www.wikiwand.com/en/articles/Lex_(software)) or [flex](https://github.com/westes/flex).
 
-You can use this below command to run the compiled `lex` file
+You can use the commands below to run the compiled `lex` files:
 
 ```bash
-lex {your lex file} ; cc lex.yy.c -lfl ; a.out
+lex FILENAME.l ; cc lex.yy.c -lfl ; ./a.out
+```
+
+You can use the commands below to run the compiled `lex` and `yacc` files:
+
+```bash
+yacc -d FILENAME.y ; lex FILENAME.l ; cc lex.yy.c y.tab.c -lfl ; ./a.out
 ```
 
 ## FYIs 📚
