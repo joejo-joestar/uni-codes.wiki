@@ -1,16 +1,40 @@
 All the codes in the [Compiler Construction directory](https://github.com/joejo-joestar/uni-codes/tree/main/Year%203/Compiler%20Construction) can be run on any terminal with [lex](https://www.wikiwand.com/en/articles/Lex_(software)) or [flex](https://github.com/westes/flex).
 
-You can use the commands below to run the compiled `lex` files:
+You can add the below bash functions to your `.bashrc` file
 
 ```bash
-lex FILENAME.l ; cc lex.yy.c -lfl ; ./a.out
+# ----------------------------------------
+
+# -- lex compile function ----------------
+function lcompile {
+    lex -o "$1.yy.c" "$1.l" ;
+    gcc "$1.yy.c" -o "$1"
+}
+
+# -- yacc and lex compile function -------
+function yycompile {
+    yacc -dv "$1.y" -o "$1.tab.c" ;
+    lex -o "$1.yy.c" "$1.l" ;
+    gcc "$1.yy.c" "$1.tab.c" -lm -o "$1"
+}
+
+# ----------------------------------------
+
 ```
 
-You can use the commands below to run the compiled `lex` and `yacc` files:
+These functions can be used like so:
 
 ```bash
-yacc -d FILENAME.y ; lex FILENAME.l ; cc lex.yy.c y.tab.c -lfl ; ./a.out
+# -- lex compile ----------------------
+lcompile name_of_file
+
+# -- yacc and lex compile -------------
+yycompile name_of_file
+
 ```
+
+
+And finally the compiled files can be run simply by using `./name_of_file` or `name_of_file`.
 
 ## FYIs 📚
 - [Regular Expressions](https://github.com/joejo-joestar/uni-codes/wiki/Compiler-Construction:-Regular-Expressions)
